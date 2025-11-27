@@ -1,0 +1,20 @@
+# Virtual env
+.FSvenv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs + editor files
+logs/
+.vscode/
+
+# Data folders
+data/raw/*
+data/processed/*
+!data/.gitkeep
+
+# Environment files
+.env
