@@ -1,0 +1,14 @@
+# configs/xgb.yaml
+# XGBoost hyperparameters – easy to change without touching code
+
+model_params:
+  objective: binary:logistic     # We predict up/down
+  eval_metric: logloss
+  eta: 0.05                      # Learning rate
+  max_depth: 6
+  subsample: 0.8
+  colsample_bytree: 0.8
+  seed: 42
+
+num_boost_round: 200             # How many trees to build
+early_stopping_rounds: 20        # Stop if no improvement

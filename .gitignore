@@ -11,10 +11,24 @@ __pycache__/
 logs/
 .vscode/
 
-# Data folders
+# Data folders (Keep folders, ignore content)
 data/raw/*
 data/processed/*
 !data/.gitkeep
 
 # Environment files
 .env
+
+# MLflow Experiment Logs (IMPORTANT: Add this!)
+mlruns/
+
+# MLflow Database
+mlflow.db
+
+# Python Package Junk
+*.egg-info/
+__pycache__/
+*.pyc
+
+# Optional: Ignore generated HTML reports
+*.html

@@ -1,0 +1,11 @@
+
+seq_len: 20               # lookback period (same as your previous sequences)
+num_features: 8           # number of input features (your indicators)
+filters: 32               # Conv1D output channels
+kernel_size: 3            # convolution kernel
+lstm_units: 64            # LSTM hidden units
+dropout: 0.2              # dropout rate
+learning_rate: 0.001      # Adam optimizer learning rate
+batch_size: 32            # training batch size
+epochs: 30                # max epochs (early stopping will stop earlier)
+patience: 5               # early stopping patience
